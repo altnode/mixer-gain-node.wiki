@@ -1,1 +1,1 @@
-Welcome to the mixer-gain-node wiki!
+![](https://github.com/altnode/mixer-gain-node/wiki/images/mixer-gain-node.png)
